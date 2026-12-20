@@ -8,24 +8,46 @@ export default function Contact() {
 
   const handleChange = (e) => setFormData({ ...formData, [e.target.name]: e.target.value });
 
-  const encode = (data) =>
-    Object.keys(data).map((k) => encodeURIComponent(k) + '=' + encodeURIComponent(data[k])).join('&');
-
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
+    if (formData['bot-field']) return;
+
     setFormState({ submitting: true, submitted: false, error: null });
-    fetch('/', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: encode({ 'form-name': 'contact', ...formData }),
-    })
-      .then(() => {
-        setFormState({ submitting: false, submitted: true, error: null });
-        setFormData({ name: '', email: '', subject: '', message: '', 'bot-field': '' });
-      })
-      .catch(() =>
-        setFormState({ submitting: false, submitted: false, error: 'An error occurred. Please send a direct email.' })
-      );
+
+    try {
+      const response = await fetch(`https://formsubmit.co/ajax/${personalInfo.email}`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          subject: formData.subject,
+          message: formData.message,
+          _subject: `Portfolio Contact: ${formData.subject}`,
+          _replyto: formData.email,
+          _honey: formData['bot-field'],
+          _template: 'table',
+        }),
+      });
+
+      const result = await response.json();
+
+      if (!response.ok || result.success === false || result.success === 'false') {
+        throw new Error(result.message || 'Failed to send message.');
+      }
+
+      setFormState({ submitting: false, submitted: true, error: null });
+      setFormData({ name: '', email: '', subject: '', message: '', 'bot-field': '' });
+    } catch (err) {
+      setFormState({
+        submitting: false,
+        submitted: false,
+        error: 'Could not send message right now. Please email me directly at ' + personalInfo.email,
+      });
+    }
   };
 
   const inputClass =
@@ -124,8 +146,7 @@ export default function Contact() {
                   </button>
                 </div>
               ) : (
-                <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" onSubmit={handleSubmit} className="space-y-4">
-                  <input type="hidden" name="form-name" value="contact" />
+                <form onSubmit={handleSubmit} className="space-y-4">
                   <p className="hidden">
                     <label>Don't fill this out: <input name="bot-field" value={formData['bot-field']} onChange={handleChange} /></label>
                   </p>
