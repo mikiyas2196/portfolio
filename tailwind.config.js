@@ -8,20 +8,28 @@ export default {
   theme: {
     extend: {
       colors: {
-        accent: {
-          50: '#eef2ff',
-          100: '#e0e7ff',
-          400: '#818cf8',
-          500: '#6366f1',
-          600: '#4f46e5',
-          700: '#4338ca',
+        gold: {
+          primary: '#D4AF37',
+          bright: '#F1C75B',
+          dark: '#A88724',
+          soft: '#F7E8B0',
+          pale: '#FBF6E8',
+          'dark-tint': '#302817',
         },
-        dark: {
-          bg: '#0b0f17',
-          card: '#131926',
-          border: '#1f293d',
-          hover: '#1a2234',
-        }
+        noir: {
+          deep: '#0B0B0D',
+          primary: '#141414',
+          charcoal: '#202020',
+          secondary: '#292929',
+          surface: '#303030',
+        },
+        ivory: {
+          pure: '#FFFFFF',
+          soft: '#FAFAFA',
+          gray: '#F3F3F3',
+          border: '#E5E5E5',
+          muted: '#666666',
+        },
       },
       fontFamily: {
         sans: ['Inter', 'sans-serif'],

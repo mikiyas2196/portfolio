@@ -31,7 +31,7 @@ export default function App() {
   const toggleTheme = () => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
 
   return (
-    <div className="min-h-screen bg-white dark:bg-[#0b0f17] transition-colors duration-300">
+    <div className="min-h-screen bg-ivory-pure dark:bg-noir-deep text-noir-secondary dark:text-ivory-border transition-colors duration-300">
       <Navbar theme={theme} toggleTheme={toggleTheme} />
       <main>
         <Hero />

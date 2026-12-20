@@ -5,6 +5,21 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     
+    <!-- Prevent theme flash before React mounts -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
     <!-- Primary Meta Tags -->
     <title>Mikiyas Sebsibe Taye | Full-Stack Web Developer</title>
     <meta name="title" content="Mikiyas Sebsibe Taye | Full-Stack Web Developer" />
@@ -29,7 +44,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   </head>
-  <body class="bg-[#0b0f17] text-slate-100 font-sans antialiased selection:bg-indigo-500 selection:text-white min-h-screen">
+  <body class="bg-ivory-pure dark:bg-noir-deep text-noir-secondary dark:text-ivory-border font-sans antialiased selection:bg-gold-primary selection:text-noir-primary min-h-screen">
     <!-- Hidden form for Netlify form detection during build -->
     <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
       <input type="text" name="name" />

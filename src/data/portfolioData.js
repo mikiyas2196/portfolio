@@ -9,11 +9,10 @@ export const personalInfo = {
   initials: "MS",
   title: "FULL-STACK WEB DEVELOPER",
   tagline: "Building practical web experiences with modern technologies.",
-  summary: "Recent Information Technology graduate from Jimma University with hands-on experience building functional full-stack and AI-powered web applications using React, Node.js, Laravel, and Firebase.",
+  summary: "Full Stack Developer specializing in building scalable web applications, AI-integrated systems, and Retrieval-Augmented Generation (RAG) solutions using React, Node.js, Laravel, supabase, and modern AI technologies.",
   location: "Addis Ababa, Ethiopia",
   phone: "0947092246",
   email: "mikiiyassebsibe@gmail.com",
-  cvPath: "/Mikiyas-Sebsibe-Taye-CV.pdf",
   
   // NOTE: Replace placeholders below with your exact URLs when ready
   socialLinks: {
@@ -29,9 +28,9 @@ export const aboutData = {
   heading: "About Me",
   subtitle: "01 — ABOUT",
   bio: [
-    "I am a recent Information Technology graduate from Jimma University (graduating 2026) with a CGPA of 3.78/4.00. I specialize in full-stack web development with hands-on experience using React, Node.js, Laravel, and Firebase.",
-    "My background includes both independent project development and team collaboration on real-world systems — such as a university laboratory reservation system and a client-facing web showcase platform for a local business.",
-    "As an ambitious early-career developer, I am committed to continuous learning, practical problem solving, and leveraging modern technologies and AI tools to create functional, high-quality digital solutions."
+    "I am a Full Stack Developer specializing in building scalable, user friendly web applications and AI-integrated systems. My technical expertise includes Next.js, Node.js, Laravel, Supabase, and modern AI technologies, with a particular interest in Retrieval-Augmented Generation (RAG) and intelligent web solutions.",
+    "I have practical experience developing real-world applications, including an AI-powered Ethiopian Tourist Destination Assistant, an AI-powered CV Builder and Interview Preparation Platform, and client-focused web solutions. I enjoy transforming complex problems into functional, efficient, and user-friendly digital products through independent development and team collaboration.",
+    "I hold a BSc in Information Technology from Jimma University with a CGPA of 3.78/4.00. I am passionate about continuous learning, innovative problem-solving, and leveraging emerging technologies to build impactful software solutions."
   ],
   statsCards: [
     {
@@ -46,8 +45,8 @@ export const aboutData = {
     },
     {
       label: "Primary Focus",
-      value: "Full-Stack Development",
-      subtext: "React, Node.js, Laravel, Firebase"
+      value: "Full-Stack & AI Systems",
+      subtext: "Next.js, Node.js, Laravel, Supabase, RAG"
     },
     {
       label: "Professional Cert",
@@ -59,10 +58,10 @@ export const aboutData = {
 
 export const skillsData = [
   {
-    id: "react",
-    name: "React",
+    id: "nextjs-react",
+    name: "Next.js & React",
     category: "Frontend Framework",
-    description: "Building responsive, component-driven, interactive web interfaces.",
+    description: "Building scalable, user-friendly, and responsive web interfaces with modern component architecture.",
     iconName: "Code2"
   },
   {
@@ -80,11 +79,18 @@ export const skillsData = [
     iconName: "Layers"
   },
   {
-    id: "firebase",
-    name: "Firebase",
-    category: "Cloud Platform",
-    description: "Working with cloud-based application data, authentication, and backend services.",
-    iconName: "Flame"
+    id: "supabase",
+    name: "Supabase",
+    category: "Backend & Database",
+    description: "Managing PostgreSQL databases, authentication, and real-time cloud backend services.",
+    iconName: "Database"
+  },
+  {
+    id: "ai-rag",
+    name: "AI & RAG Systems",
+    category: "AI Integration",
+    description: "Building AI-integrated applications and Retrieval-Augmented Generation (RAG) solutions.",
+    iconName: "Sparkles"
   },
   {
     id: "git",
@@ -116,97 +122,67 @@ export const experienceData = [
 
 export const projectsData = [
   {
-    id: "ai-interview-prep",
-    title: "AI-Powered Personalized Interview Preparation Platform",
-    subtitle: "Interactive AI Coaching & Real-Time Candidate Evaluation",
-    category: "Independent AI & Full-Stack Project",
-    typeBadge: "AI Web Application",
+    id: "ethiopia-tourism-assistant",
+    title: "Ethiopian Tourist Destination Assistant",
+    subtitle: "RAG-Powered AI Tourism & Knowledge Platform",
+    category: "Full-Stack AI & RAG Project",
+    typeBadge: "AI & RAG Platform",
     featured: true,
-    emphasis: "Latest Project",
-    image: "/images/projects/ai-interview-prep.svg",
-    shortDescription: "An AI-driven interactive web platform designed to provide personalized interview coaching, dynamic question generation, and real-time candidate evaluation.",
-    longDescription: "The AI-Powered Personalized Interview Preparation Platform helps job seekers practice technical and behavioral interviews with customized question sets, real-time response analysis, and tailored performance evaluation driven by artificial intelligence.",
-    technologies: ["React", "Node.js", "AI / LLM Integration", "Tailwind CSS"],
-    keyFeatures: [
-      "Personalized interview question generation based on target role & level",
-      "Real-time AI response evaluation and performance scoring",
-      "Behavioral and technical practice modes with constructive feedback",
-      "Interactive responsive user interface for seamless candidate practice sessions"
-    ],
-    contribution: "Independently architected and developed the full-stack web application, user interface, and AI prompt engineering workflows.",
-    demoUrl: "https://frontend-amber-sigma-33.vercel.app",
-    githubUrl: null // Configure when available
-  },
-  {
-    id: "kenean-kids",
-    title: "Kenean Kids",
-    subtitle: "Web-Based Kids Clothing Showcase Platform",
-    category: "Independent Full-Stack Project",
-    typeBadge: "Independent Project",
-    featured: true,
-    emphasis: "Strong Visual Focus",
-    image: "/images/projects/kenean-kids.svg",
-    shortDescription: "An independently designed and developed full-stack advertising/showcase platform for a kids' clothing shop in Addis Ababa.",
-    longDescription: "Kenean Kids is a client-facing web application created to showcase children's apparel for a retail shop in Addis Ababa. Designed and built from scratch as an independent project, it provides seamless product discovery and direct communication between customers and the shop owner.",
-    technologies: ["React", "Node.js", "Firebase"],
-    keyFeatures: [
-      "Product filtering by gender, age group, and category",
-      "Direct customer-to-owner contact feature for quick inquiries",
-      "Responsive user interface optimized for mobile shoppers",
-      "Cloud backend integration with Firebase for product state and data management"
-    ],
-    contribution: "Independently designed and developed the entire application from UI mockups to full-stack deployment.",
-    demoUrl: "https://cerulean-begonia-dc991c.netlify.app",
-    githubUrl: null // Configure when available
-  },
-  {
-    id: "construction-mgmt",
-    title: "Construction Company Management System",
-    subtitle: "Multi-Role Enterprise Operations Platform",
-    category: "Team Project — Final Year",
-    typeBadge: "Final Year Team Project",
-    featured: true,
-    image: "/images/projects/construction-mgmt.svg",
-    shortDescription: "A multi-role web platform developed as a final-year team project for construction company management.",
-    longDescription: "This web platform was built to digitize and coordinate operations across construction company sites. It features role-based access control catering to five key organizational roles, streamlining workforce management, material logistics, and site reporting.",
-    technologies: ["Laravel", "PHP", "MySQL", "Tailwind CSS"],
-    rolesSupported: [
-      "Admin",
-      "Project Manager",
-      "Site Engineer",
-      "Store Keeper",
-      "Worker"
+    emphasis: "Featured",
+    image: "/images/projects/ethiopia-tourism.svg",
+    shortDescription: "A full-stack AI-powered tourism platform built with Retrieval-Augmented Generation (RAG) to help users explore Ethiopia's historical sites, national parks, cultural attractions, and travel destinations.",
+    longDescription: "A full-stack AI-powered tourism platform built with Retrieval-Augmented Generation (RAG) to help users explore Ethiopia's historical sites, national parks, cultural attractions, and travel destinations. It delivers answers grounded in an administrator-managed tourism knowledge base, with semantic search, source citations, conversational history, document management, and role-based access control.",
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "Supabase (PostgreSQL)",
+      "Google Gemini API",
+      "Render"
     ],
     keyFeatures: [
-      "Multi-role architecture with fine-grained access control",
-      "HR Management module for staff tracking",
-      "Material Request Management workflow for site engineers and store keepers",
-      "Daily and Weekly Progress Reporting modules"
+      "Retrieval-Augmented Generation (RAG) grounded in an admin-managed knowledge base",
+      "Semantic search with verifiable source citations",
+      "Persistent conversational history and document management",
+      "Role-based access control for administrators and travelers"
     ],
-    contribution: "Collaborated in a development team to design database schemas, implement role-based backend controllers, and integrate multi-module reporting interfaces.",
-    demoUrl: null,
+    contribution: "Designed and developed the full-stack Next.js, Express.js, Supabase, and Gemini RAG architecture end-to-end.",
+    demoUrl: "https://ethiopia-tourism-frontend.onrender.com",
     githubUrl: null
   },
   {
-    id: "lab-reservation",
-    title: "Centralized Lab Reservation System",
-    subtitle: "University Academic Infrastructure Solution",
-    category: "University Internship Project",
-    typeBadge: "Internship Project",
+    id: "ai-cv-interview-prep",
+    title: "AI-Powered CV Builder & Interview Preparation Platform",
+    subtitle: "ATS CV Generation, Skill Gap Analysis & Voice Mock Interviews",
+    category: "Full-Stack AI Career Platform",
+    typeBadge: "AI Career Platform",
     featured: true,
-    image: "/images/projects/lab-reservation.svg",
-    shortDescription: "A centralized laboratory reservation system developed during IT internship at Jimma University ICT Development Office.",
-    longDescription: "Developed to solve scheduling conflicts and eliminate paper forms across university computer labs. The system provides an automated reservation workflow for faculty members and department leaders.",
-    technologies: ["Laravel", "React", "MySQL", "Git"],
-    keyFeatures: [
-      "Online laboratory reservation booking system",
-      "Dedicated Teacher reservation request workflow",
-      "Department Head approval and reservation management interface",
-      "Centralized schedule availability tracking to eliminate double-booking",
-      "Complete replacement of manual, paper-based reservation forms"
+    emphasis: "Featured",
+    image: "/images/projects/ai-interview-prep.svg",
+    shortDescription: "A full-stack AI-powered career development platform that helps candidates create ATS-friendly CVs, identify job-specific skill gaps, and prepare for technical and behavioral interviews.",
+    longDescription: "A full-stack AI-powered career development platform that helps candidates create ATS-friendly CVs, identify job-specific skill gaps, and prepare for technical and behavioral interviews. It features AI-enhanced CV generation, multiple templates, PDF and Word exports, voice-enabled mock interviews, personalized feedback, candidate memory, and tailored 7-day preparation plans.",
+    technologies: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "Supabase (PostgreSQL)",
+      "Google Gemini API",
+      "Render"
     ],
-    contribution: "Worked as part of the ICT Development Office intern team contributing to both frontend UI components and backend reservation API endpoints.",
-    demoUrl: null,
+    keyFeatures: [
+      "AI-enhanced ATS-friendly CV builder with multiple templates, PDF & Word exports",
+      "Job-specific skill gap analysis and tailored 7-day preparation plans",
+      "Voice-enabled technical and behavioral mock interviews",
+      "Personalized AI feedback with persistent candidate memory"
+    ],
+    contribution: "Architected and built the full-stack career platform, voice interview flows, document export pipelines, and Gemini AI integrations.",
+    demoUrl: "https://ai-interview-prep-frontend-36a9.onrender.com",
     githubUrl: null
   }
 ];
@@ -218,12 +194,20 @@ export const educationData = {
   graduationYear: "2026",
   cgpa: "3.78 / 4.00",
   cgpaHighlight: "3.78",
-  certification: {
-    title: "Cisco Certified Network Associate (CCNA)",
-    issuer: "Cisco",
-    badgeText: "Professional Networking Certification",
-    description: "Core networking concepts, IP connectivity, network security fundamentals, and automation."
-  }
+  certifications: [
+    {
+      title: "Cisco Certified Network Associate (CCNA)",
+      issuer: "Cisco",
+      badgeText: "Professional Networking Certification",
+      description: "Core networking concepts, IP connectivity, network security fundamentals, and automation."
+    },
+    {
+      title: "CCTV Camera Installation and Configuration",
+      issuer: "I Shield Security Solutions & Hikvision",
+      badgeText: "Security Systems Certification",
+      description: "Practical training in CCTV surveillance camera installation, system setup, and configuration."
+    }
+  ]
 };
 
 export const creativeExperienceData = {
@@ -246,21 +230,21 @@ export const servicesData = [
   {
     number: "01",
     title: "Frontend Development",
-    description: "Building responsive, accessible, and interactive web interfaces using React and modern CSS frameworks."
+    description: "Building responsive, accessible, and user-friendly web interfaces using Next.js, React, TypeScript, and Tailwind CSS."
   },
   {
     number: "02",
-    title: "Backend Development",
-    description: "Developing RESTful APIs, database structures, and backend business logic using Node.js and Laravel."
+    title: "Backend & Database Systems",
+    description: "Developing scalable RESTful APIs, role-based access control, and PostgreSQL databases with Node.js, Express.js, Laravel, and Supabase."
   },
   {
     number: "03",
     title: "Full-Stack Web Applications",
-    description: "Building complete, scalable web applications connecting client-side interfaces with robust server solutions."
+    description: "Architecting complete, production-ready web platforms from interactive client interfaces to secure backend services and document exports."
   },
   {
     number: "04",
-    title: "Firebase-Powered Solutions",
-    description: "Integrating real-time data management, user authentication, and cloud services for rapid digital solutions."
+    title: "AI & RAG Solutions",
+    description: "Building AI-integrated applications and Retrieval-Augmented Generation (RAG) systems with semantic search, source citations, and the Google Gemini API."
   }
 ];
