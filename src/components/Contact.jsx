@@ -133,22 +133,22 @@ export default function Contact() {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label htmlFor="name" className="block text-xs font-mono text-noir-secondary dark:text-[#B5B5B5] mb-1.5 font-medium">Your Name *</label>
-                      <input type="text" id="name" name="name" required value={formData.name} onChange={handleChange} placeholder="John Doe" className={inputClass} />
+                      <input type="text" id="name" name="name" required value={formData.name} onChange={handleChange} className={inputClass} />
                     </div>
                     <div>
                       <label htmlFor="email" className="block text-xs font-mono text-noir-secondary dark:text-[#B5B5B5] mb-1.5 font-medium">Your Email *</label>
-                      <input type="email" id="email" name="email" required value={formData.email} onChange={handleChange} placeholder="john@example.com" className={inputClass} />
+                      <input type="email" id="email" name="email" required value={formData.email} onChange={handleChange} className={inputClass} />
                     </div>
                   </div>
 
                   <div>
                     <label htmlFor="subject" className="block text-xs font-mono text-noir-secondary dark:text-[#B5B5B5] mb-1.5 font-medium">Subject *</label>
-                    <input type="text" id="subject" name="subject" required value={formData.subject} onChange={handleChange} placeholder="Web Project Inquiry / Opportunity" className={inputClass} />
+                    <input type="text" id="subject" name="subject" required value={formData.subject} onChange={handleChange} className={inputClass} />
                   </div>
 
                   <div>
                     <label htmlFor="message" className="block text-xs font-mono text-noir-secondary dark:text-[#B5B5B5] mb-1.5 font-medium">Your Message *</label>
-                    <textarea id="message" name="message" required rows={5} value={formData.message} onChange={handleChange} placeholder="Tell me about your project or opportunity..." className={`${inputClass} resize-none`} />
+                    <textarea id="message" name="message" required rows={5} value={formData.message} onChange={handleChange} className={`${inputClass} resize-none`} />
                   </div>
 
                   {formState.error && (
