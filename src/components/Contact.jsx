@@ -29,7 +29,7 @@ export default function Contact() {
   };
 
   const inputClass =
-    'w-full px-4 py-3 rounded-xl bg-ivory-soft dark:bg-noir-primary border border-ivory-border dark:border-noir-surface text-noir-primary dark:text-ivory-pure placeholder-ivory-muted dark:placeholder-[#999999] text-sm focus:outline-none focus:border-gold-primary dark:focus:border-gold-bright focus:ring-1 focus:ring-gold-primary dark:focus:ring-gold-bright transition-all';
+    'w-full px-4 py-3 rounded-xl bg-ivory-pure border border-ivory-border dark:border-noir-surface text-noir-deep caret-noir-deep text-sm focus:outline-none focus:border-gold-primary dark:focus:border-gold-bright focus:ring-1 focus:ring-gold-primary dark:focus:ring-gold-bright transition-all';
 
   return (
     <section id="contact" className="py-20 relative bg-ivory-pure dark:bg-noir-deep">
